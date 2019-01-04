@@ -1,10 +1,11 @@
 ### PRD1：理论加值
 - 前端产品使用了游戏化思维为产品本身进行了核心价值的加值
 - 该功能在前端产品文档 
-1. (定制页面)[]
-2. (销售页面)[]
-3. (社区页面)[]
-4. (等级角色说明页面)[]
+1. [定制页面](https://li-hong-ni.github.io/APP_team/#g=1&p=%E5%AE%9A%E5%88%B6%E8%AF%A6%E6%83%85)
+2. [销售页面](https://li-hong-ni.github.io/APP_team/#g=1&p=%E5%8F%91%E5%B8%83%E9%A1%B5)
+3. [社区页面](https://li-hong-ni.github.io/APP_team/#g=1&p=%E5%85%B3%E6%B3%A8%E9%A1%B5)
+4. [等级角色说明页面](https://li-hong-ni.github.io/APP_team/#g=1&p=%E7%AD%89%E7%BA%A7%E8%A7%92%E8%89%B2%E8%AF%B4%E6%98%8E%E9%A1%B5)
+5. [签到](https://li-hong-ni.github.io/APP_team/#g=1&p=%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83%E4%B8%BB%E9%A1%B5)
 
 - 该功能的游戏化思维体现在：
 1. 用户通过签到、购买、定制、销售等方式获得积分与活跃度来进行等级的提升与优惠券、物品的兑换
